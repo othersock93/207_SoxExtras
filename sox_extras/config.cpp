@@ -237,6 +237,86 @@ class CfgMagazineWells
 			"Mk207_127_HE_10Rnd"
 		};
 	};
+	class CBA_9x19_Glock_Full
+	{
+		sox_extras[] =
+		{
+			"Mk207_9x19_15Rnd"
+		};
+	};
+	class CBA_9x19_M9
+	{
+		sox_extras[] =
+		{
+			"Mk207_9x19_15Rnd"
+		};
+	};
+	class Pistol_9x21
+	{
+		sox_extras[] =
+		{
+			"Mk207_9x19_15Rnd"
+		};
+	};
+	class CBA_9x19_HiPower
+	{
+		sox_extras[] =
+		{
+			"Mk207_9x19_15Rnd"
+		};
+	};
+	class CBA_9x19_P320
+	{
+		sox_extras[] =
+		{
+			"Mk207_9x19_15Rnd"
+		};
+	};
+	class CBA_9x19_USP
+	{
+		sox_extras[] =
+		{
+			"Mk207_9x19_15Rnd"
+		};
+	};
+	class CBA_9x19_ScorpionEvo3
+	{
+		sox_extras[] =
+		{
+			"Mk207_9x19_30Rnd",
+			"Mk207_9x19_30Rnd_TR"
+		};
+	};
+	class CBA_9x19_MP5
+	{
+		sox_extras[] =
+		{
+			"Mk207_9x19_30Rnd",
+			"Mk207_9x19_30Rnd_TR"
+		};
+	};
+	class CBA_45ACP_1911
+	{
+		sox_extras[] =
+		{
+			"Mk207_45_7rnd"
+		};
+	};
+	class PistolHeavy_01_45ACP
+	{
+		sox_extras[] =
+		{
+			"Mk207_45_13rnd"
+		};
+	};
+	class CBA_45ACP_Glock_Full
+	{
+		sox_extras[] =
+		{
+			"Mk207_45_25rnd",
+			"Mk207_45_25rnd_TR"
+		};
+	};
 ////// SMA FIXES //////
 	class CBA_68SPC_STANAG
 	{

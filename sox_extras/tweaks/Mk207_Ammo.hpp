@@ -4,6 +4,8 @@
 	class rhsusf_B_300winmag;
 	class B_762x51_Ball;
     class rhsusf_ammo_127x99_mk211;
+    class B_9x21_Ball;
+    class B_45ACP_Ball;
 
 	class Mk207_SPR: B_556x45_Ball
 	{
@@ -128,4 +130,38 @@
 		hit=90;
 		indirectHit=0;
 		indirectHitRange=0;
+    };
+    class Mk207_9x19: B_9x21_Ball
+    {
+        hit = 6;
+        caliber = 1.2;
+        nvgOnly = 0;
+        model="\A3\Weapons_f\Data\bullettracer\tracer_Red";
+        ACE_caliber=5.69;
+        ACE_bulletLength=15.494;
+        ACE_bulletMass=7.452;
+        ACE_ammoTempMuzzleVelocityShifts[]={-2.655, -2.547, -2.285, -2.012, -1.698, -1.280, -0.764, -0.153, 0.596, 1.517, 2.619};
+        ACE_ballisticCoefficients[]={0.17};
+        ACE_velocityBoundaries[]={};
+        ACE_standardAtmosphere="ICAO";
+        ACE_dragModel=1;
+        ACE_muzzleVelocities[]={510, 520, 550, 565};
+        ACE_barrelLengths[]={93.5, 101.6, 127.0, 228.6};
+    };
+    class Mk207_45: B_45ACP_Ball
+    {
+        hit = 6.25;
+        caliber = 0.9;
+        nvgOnly = 0;
+        model="\A3\Weapons_f\Data\bullettracer\tracer_Red";
+        ACE_caliber=7;
+        ACE_bulletLength=17.272;
+        ACE_bulletMass=14.904;
+        ACE_ammoTempMuzzleVelocityShifts[]={-2.655, -2.547, -2.285, -2.012, -1.698, -1.280, -0.764, -0.153, 0.596, 1.517, 2.619};
+        ACE_ballisticCoefficients[]={0.195};
+        ACE_velocityBoundaries[]={};
+        ACE_standardAtmosphere="ASM";
+        ACE_dragModel=1;
+        ACE_muzzleVelocities[]={425, 445, 480};
+        ACE_barrelLengths[]={101.6, 127.0, 228.6};
     };

@@ -16,6 +16,11 @@
 	class ACE_10Rnd_127x99_AMAX_Mag;
 	class rhsusf_5Rnd_300winmag_xm2010;
 	class 20Rnd_762x51_Mag;
+	class 30Rnd_9x21_Mag;
+	class 16Rnd_9x21_Mag;
+	class 9Rnd_45ACP_Mag;
+	class 30Rnd_45ACP_Mag_SMG_01;
+	class 11Rnd_45ACP_Mag;
 
 	class Mk207_SPR_Mag: 30Rnd_556x45_Stanag
 	{
@@ -303,5 +308,78 @@
 	{
 		displayName = "7.62mm 20Rnd Mag Mk207LR (IR-DIM)";
 		displayNameShort = "Mk207LR IR";
+		tracersEvery = 1;
+	};
+
+	class Mk207_9x19_15Rnd: 16Rnd_9x21_Mag
+	{
+		author = "Socks";
+		ammo = "Mk207_9x19";
+		displayName = "9mm 15Rnd Mag Mk207";
+		displayNameShort = "9mm Mk207";
+		descriptionShort = "9mm Special Purpose Round";
+		initSpeed = 510;
+		tracersEvery = 0;
+		mass = 6;
+		count = 15;
+	};
+	class Mk207_9x19_30Rnd: 30Rnd_9x21_Mag
+	{
+		author = "Socks";
+		ammo = "Mk207_9x19";
+		displayName = "9mm 30Rnd Mag Mk207";
+		displayNameShort = "9mm Mk207";
+		descriptionShort = "9mm Special Purpose Round";
+		initSpeed = 510;
+		tracersEvery = 0;
+		mass = 10;
+	};
+	class Mk207_9x19_30Rnd_TR: Mk207_9x19_30Rnd
+	{
+		displayName = "9mm 30Rnd Mag Mk207 (Tracers)";
+		displayNameShort = "9mm Mk207 Red";
+		tracersEvery = 1;
+	};
+
+	class Mk207_45_7rnd: 9Rnd_45ACP_Mag
+	{
+		author = "Socks";
+		ammo = "Mk207_45";
+		displayName = ".45 7Rnd Mag Mk207";
+		displayNameShort = ".45 Mk207";
+		descriptionShort = ".45 Special Purpose Round";
+		initSpeed = 425;
+		tracersEvery = 0;
+		mass = 6;
+		count = 7;
+	};
+	class Mk207_45_13Rnd: 11Rnd_45ACP_Mag
+	{
+		author = "Socks";
+		ammo = "Mk207_45";
+		displayName = ".45 13Rnd Mag Mk207";
+		displayNameShort = ".45 Mk207";
+		descriptionShort = ".45 Special Purpose Round";
+		initSpeed = 425;
+		tracersEvery = 0;
+		mass = 6;
+		count = 13;
+	};
+	class Mk207_45_25Rnd: 30Rnd_45ACP_Mag_SMG_01
+	{
+		author = "Socks";
+		ammo = "Mk207_45";
+		displayName = ".45 25Rnd Mag Mk207";
+		displayNameShort = ".45 Mk207";
+		descriptionShort = ".45 Special Purpose Round";
+		initSpeed = 425;
+		tracersEvery = 0;
+		mass = 10;
+		count = 25;
+	};
+	class Mk207_45_25Rnd_TR: Mk207_45_25Rnd
+	{
+		displayName = ".45 25Rnd Mag Mk207 (Tracers)";
+		displayNameShort = ".45 Mk207 Red";
 		tracersEvery = 1;
 	};
