@@ -942,7 +942,7 @@
 		hiddenSelectionsTextures[] = 
 		{
 			"\ADF_Gear\adfrc_helmets\data\teamwendy_co.paa",
-			"\sox_extras\headgear\tx\amp_cover_co.paa",
+			"\sox_extras\headgear\tx\mmp_cover_co.paa",
 			"\ADF_Gear\adfrc_helmets\data\teamwendy_rails_co.paa",
 			"\ADF_Gear\adfrc_helmets\data\teamwendy_helstar_ca.paa",
 			"\ADF_Gear\adfrc_helmets\data\teamwendy_battery_pack_co.paa",
@@ -975,7 +975,7 @@
 		hiddenSelectionsTextures[] = 
 		{
 			"\ADF_Gear\adfrc_helmets\data\teamwendy_co.paa",
-			"\sox_extras\headgear\tx\amp_cover_co.paa",
+			"\sox_extras\headgear\tx\mmp_cover_co.paa",
 			"\ADF_Gear\adfrc_helmets\data\teamwendy_rails_co.paa",
 			"\ADF_Gear\adfrc_helmets\data\teamwendy_helstar_ca.paa",
 			"\ADF_Gear\adfrc_helmets\data\teamwendy_battery_pack_co.paa",
@@ -990,7 +990,7 @@
 			"",
 			"#(rgb,8,8,3)color(0.062745,0.062745,0.062745,1)",
 			"",
-			"\sox_extras\headgear\tx\amp_scrim_co.paa"
+			"\sox_extras\headgear\tx\mmp_scrim_co.paa"
 		};
 		class XtdGearInfo
 		{
@@ -1008,7 +1008,7 @@
 		hiddenSelectionsTextures[] = 
 		{
 			"\ADF_Gear\adfrc_helmets\data\teamwendy_co.paa",
-			"\sox_extras\headgear\tx\amp_cover_co.paa",
+			"\sox_extras\headgear\tx\mmp_cover_co.paa",
 			"\ADF_Gear\adfrc_helmets\data\teamwendy_rails_co.paa",
 			"\ADF_Gear\adfrc_helmets\data\teamwendy_helstar_ca.paa",
 			"\ADF_Gear\adfrc_helmets\data\teamwendy_battery_pack_co.paa",
@@ -1041,7 +1041,7 @@
 		hiddenSelectionsTextures[] = 
 		{
 			"\ADF_Gear\adfrc_helmets\data\teamwendy_co.paa",
-			"\sox_extras\headgear\tx\amp_cover_co.paa",
+			"\sox_extras\headgear\tx\mmp_cover_co.paa",
 			"\ADF_Gear\adfrc_helmets\data\teamwendy_rails_co.paa",
 			"\ADF_Gear\adfrc_helmets\data\teamwendy_helstar_ca.paa",
 			"\ADF_Gear\adfrc_helmets\data\teamwendy_battery_pack_co.paa",
@@ -1056,7 +1056,7 @@
 			"",
 			"",
 			"",
-			"\sox_extras\headgear\tx\amp_scrim_co.paa"
+			"\sox_extras\headgear\tx\mmp_scrim_co.paa"
 		};
 		class XtdGearInfo
 		{

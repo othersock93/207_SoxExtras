@@ -192,28 +192,70 @@
 					"AMCU",
 					"AMPU",
 					"AMCS",
-					"AMCT"
+					"AMCT",
+					"MMPU",
+					"GPU",
+					"DPCU",
+					"DPDU",
+					"DPTU",
+					"DPSU",
+					"DPNU"
 				};
 				hiddenSelection = "Camo";
 				class AMCU
 				{
-					texture = "\sox_extras\uni\tx\207amc_uni.paa";
+					texture = "\sox_extras\uni\tx\207amc_uni_co.paa";
 					image = "\sox_extras\ui\amc_co.paa";
 				};
 				class AMPU
 				{
-					texture = "\sox_extras\uni\tx\207amp_uni.paa";
+					texture = "\sox_extras\uni\tx\207amp_uni_co.paa";
 					image = "\sox_extras\ui\amp_co.paa";
 				};
 				class AMCS
 				{
-					texture = "\sox_extras\uni\tx\207ams_uni.paa";
+					texture = "\sox_extras\uni\tx\207ams_uni_co.paa";
 					image = "\sox_extras\ui\ams_co.paa";
 				};
 				class AMCT
 				{
-					texture = "\sox_extras\uni\tx\207amt_uni.paa";
+					texture = "\sox_extras\uni\tx\207amt_uni_co.paa";
 					image = "\sox_extras\ui\amt_co.paa";
+				};
+				class MMPU
+				{
+					texture = "\sox_extras\uni\tx\mmpu_uni_co.paa";
+					image = "\sox_extras\ui\mmpu_co.paa";
+				};
+				class GPU
+				{
+					texture = "\sox_extras\uni\tx\gpu_uni_co.paa";
+					image = "\sox_extras\ui\gpu_co.paa";
+				};
+				class DPCU
+				{
+					texture = "\sox_extras\uni\tx\dpcu_uni_co.paa";
+					image = "\sox_extras\ui\dpcu_co.paa";
+				};
+				class DPDU
+				{
+					texture = "\sox_extras\uni\tx\dpdu_uni_co.paa";
+					image = "\sox_extras\ui\dpdu_co.paa";
+				};
+				class DPTU
+				{
+					texture = "\sox_extras\uni\tx\dptu_uni_co.paa";
+					image = "\sox_extras\ui\dptu_co.paa";
+				};
+				class DPSU
+				{
+					texture = "\sox_extras\uni\tx\dpsu_uni_co.paa";
+					image = "\sox_extras\ui\dpsu_co.paa";
+				};
+				class DPNU
+				{
+					texture = "\sox_extras\uni\tx\dpnu_uni_co.paa";
+					image = "\sox_extras\ui\dpnu_co.paa";
 				};
 			};
 			class sleeves
@@ -233,6 +275,116 @@
 				{
 					label = "Rolled";
 					description = "Some Roll";
+				};
+			};
+		};
+
+		class g3_sf_207
+		{
+			label = "Crye G3 Survival Fatigues";
+			author = "Socks";
+			textureOptions[] =
+			{
+				"camo"
+			};
+			class camo
+			{
+				label = "Camo";
+				values[] =
+				{
+					"AMCU_sf",
+					"AMPU_sf",
+					"AMCT_sf",
+					"MMPU_sf",
+					"DPCU_sf",
+					"DPDU_sf",
+					"DPTU_sf",
+					"DPNU_sf"
+				};
+				hiddenSelections[] = 
+				{
+					"Camo",
+					"Camo3"
+				};
+				class AMCU_sf
+				{
+					label = "AMCU";
+					textures[] = 
+					{
+						"\sox_extras\uni\tx\amc_uni_sf_co.paa",
+						"\sox_extras\uni\tx\amc_basicbody_co.paa"
+					};
+					image = "\sox_extras\ui\amc_co.paa";
+				};
+				class AMPU_sf
+				{
+					label = "AMPU";
+					textures[] = 
+					{
+						"\sox_extras\uni\tx\amp_uni_sf_co.paa",
+						"\sox_extras\uni\tx\amc_basicbody_co.paa"
+					};
+					image = "\sox_extras\ui\amp_co.paa";
+				};
+				class AMCT_sf
+				{
+					label = "AMCT";
+					textures[] = 
+					{
+						"\sox_extras\uni\tx\amct_uni_sf_co.paa",
+						"\A3\Characters_F_Exp\BLUFOR\Data\U_BT_Soldier_AR_F_tna_01_co.paa"
+					};
+					image = "\sox_extras\ui\amt_co.paa";
+				};
+				class MMPU_sf
+				{
+					label = "MMPU";
+					textures[] = 
+					{
+						"\sox_extras\uni\tx\mmpu_uni_sf_co.paa",
+						"\A3\Characters_F\Common\Data\basicbody_black_co.paa"
+					};
+					image = "\sox_extras\ui\mmpu_co.paa";
+				};
+				class DPCU_sf
+				{
+					label = "DPCU";
+					textures[] = 
+					{
+						"\sox_extras\uni\tx\dpcu_uni_sf_co.paa",
+						"\sox_extras\uni\tx\amc_basicbody_co.paa"
+					};
+					image = "\sox_extras\ui\dpcu_co.paa";
+				};
+				class DPDU_sf
+				{
+					label = "DPDU";
+					textures[] = 
+					{
+						"\sox_extras\uni\tx\dpdu_uni_sf_co.paa",
+						"\sox_extras\uni\tx\arid_basicbody_co.paa"
+					};
+					image = "\sox_extras\ui\dpdu_co.paa";
+				};
+				class DPTU_sf
+				{
+					label = "DPTU";
+					textures[] = 
+					{
+						"\sox_extras\uni\tx\dptu_uni_sf_co.paa",
+						"\A3\Characters_F_Enoch\Uniforms\Data\basicbody_wdl_co.paa"
+					};
+					image = "\sox_extras\ui\dptu_co.paa";
+				};
+				class DPNU_sf
+				{
+					label = "DPNU";
+					textures[] = 
+					{
+						"\sox_extras\uni\tx\dpnu_uni_sf_co.paa",
+						"\A3\Characters_F\Common\Data\basicbody_black_co.paa"
+					};
+					image = "\sox_extras\ui\dpnu_co.paa";
 				};
 			};
 		};
