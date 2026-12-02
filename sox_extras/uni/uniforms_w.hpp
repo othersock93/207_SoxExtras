@@ -5,7 +5,7 @@
 	{ 
 		scope = 2;
 		author = "Socks";
-		displayName = "Crye G3 Combat Fatigues (207)";
+		displayName = "Crye G3 Combat Fatigues (AMCU)";
 		picture = "\sox_extras\uni\ui\sleeve_ca.paa";
 		model = "\A3\characters_f\Common\Suitpacks\suitpack_universal_F.p3d";
 		hiddenSelections[] = {"Camo"};
@@ -27,7 +27,7 @@
 	{ 
 		scope = 2;
 		author = "Socks";
-		displayName = "Crye G3 Combat Fatigues (207/Rolled)";
+		displayName = "Crye G3 Combat Fatigues (AMCU/Rolled)";
 		picture = "\sox_extras\uni\ui\roll_ca.paa";
 		model = "\A3\characters_f\Common\Suitpacks\suitpack_universal_F.p3d";
 		hiddenSelections[] = {"Camo"};

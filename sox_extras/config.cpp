@@ -382,16 +382,6 @@ class CfgMagazineWells
 	};
 };
 
-class CfgFaces
-{
-//	#include "faces\fem_faces.hpp"
-};
-
-class CfgHeads
-{
-//	#include "faces\fem_heads.hpp"
-};
-
 class CfgGlasses
 {
 	#include "glasses\facemasks.hpp"
