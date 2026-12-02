@@ -292,23 +292,22 @@
 				label = "Camo";
 				values[] =
 				{
-					"AMCU_sf",
-					"AMPU_sf",
-					"AMCT_sf",
-					"MMPU_sf",
-					"DPCU_sf",
-					"DPDU_sf",
-					"DPTU_sf",
-					"DPNU_sf"
+					"AMCU",
+					"AMPU",
+					"AMCT",
+					"MMPU",
+					"DPCU",
+					"DPDU",
+					"DPTU",
+					"DPNU"
 				};
 				hiddenSelections[] = 
 				{
 					"Camo",
 					"Camo3"
 				};
-				class AMCU_sf
+				class AMCU
 				{
-					label = "AMCU";
 					textures[] = 
 					{
 						"\sox_extras\uni\tx\amc_uni_sf_co.paa",
@@ -316,9 +315,8 @@
 					};
 					image = "\sox_extras\ui\amc_co.paa";
 				};
-				class AMPU_sf
+				class AMPU
 				{
-					label = "AMPU";
 					textures[] = 
 					{
 						"\sox_extras\uni\tx\amp_uni_sf_co.paa",
@@ -326,9 +324,8 @@
 					};
 					image = "\sox_extras\ui\amp_co.paa";
 				};
-				class AMCT_sf
+				class AMCT
 				{
-					label = "AMCT";
 					textures[] = 
 					{
 						"\sox_extras\uni\tx\amct_uni_sf_co.paa",
@@ -336,9 +333,8 @@
 					};
 					image = "\sox_extras\ui\amt_co.paa";
 				};
-				class MMPU_sf
+				class MMPU
 				{
-					label = "MMPU";
 					textures[] = 
 					{
 						"\sox_extras\uni\tx\mmpu_uni_sf_co.paa",
@@ -346,9 +342,8 @@
 					};
 					image = "\sox_extras\ui\mmpu_co.paa";
 				};
-				class DPCU_sf
+				class DPCU
 				{
-					label = "DPCU";
 					textures[] = 
 					{
 						"\sox_extras\uni\tx\dpcu_uni_sf_co.paa",
@@ -356,9 +351,8 @@
 					};
 					image = "\sox_extras\ui\dpcu_co.paa";
 				};
-				class DPDU_sf
+				class DPDU
 				{
-					label = "DPDU";
 					textures[] = 
 					{
 						"\sox_extras\uni\tx\dpdu_uni_sf_co.paa",
@@ -366,9 +360,8 @@
 					};
 					image = "\sox_extras\ui\dpdu_co.paa";
 				};
-				class DPTU_sf
+				class DPTU
 				{
-					label = "DPTU";
 					textures[] = 
 					{
 						"\sox_extras\uni\tx\dptu_uni_sf_co.paa",
@@ -376,9 +369,8 @@
 					};
 					image = "\sox_extras\ui\dptu_co.paa";
 				};
-				class DPNU_sf
+				class DPNU
 				{
-					label = "DPNU";
 					textures[] = 
 					{
 						"\sox_extras\uni\tx\dpnu_uni_sf_co.paa",
