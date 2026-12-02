@@ -444,4 +444,76 @@
 				};
 			};
 		};
+
+		class 207_boonie
+		{
+			label = "Boonie Hat";
+			author = "Socks";
+			options[] =
+			{
+				"camo"
+			};
+			class camo
+			{
+				label = "Camo Pattern";
+				values[] =
+				{
+					"AMCU",
+					"AMPU",
+					"AMCS",
+					"AMCT",
+					"MMPU",
+					"GPU",
+					"DPCU",
+					"DPDU",
+					"DPTU",
+					"DPSU",
+					"DPNU"
+				};
+				class AMCU
+				{
+					image = "\sox_extras\ui\amc_co.paa";
+				};
+				class AMPU
+				{
+					image = "\sox_extras\ui\amp_co.paa";
+				};
+				class AMCS
+				{
+					image = "\sox_extras\ui\ams_co.paa";
+				};
+				class AMCT
+				{
+					image = "\sox_extras\ui\amt_co.paa";
+				};
+				class MMPU
+				{
+					image = "\sox_extras\ui\mmpu_co.paa";
+				};
+				class GPU
+				{
+					image = "\sox_extras\ui\gpu_co.paa";
+				};
+				class DPCU
+				{
+					image = "\sox_extras\ui\dpcu_co.paa";
+				};
+				class DPDU
+				{
+					image = "\sox_extras\ui\dpdu_co.paa";
+				};
+				class DPTU
+				{
+					image = "\sox_extras\ui\dptu_co.paa";
+				};
+				class DPSU
+				{
+					image = "\sox_extras\ui\dpsu_co.paa";
+				};
+				class DPNU
+				{
+					image = "\sox_extras\ui\dpnu_co.paa";
+				};
+			};
+		};	
 	};

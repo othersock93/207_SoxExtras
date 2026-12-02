@@ -1,18 +1,11 @@
 	class H_Booniehat_khk_hs;
     class ADFRC_Gentex_CVC_Tan_M9;
 
-	class 207_ampu_boonie: H_Booniehat_khk_hs
-	{
-		author = "Socks";
-		scope = 2;
-		displayName = "Booniehat w/ Comms (AMP)";
-		model = "\A3\Characters_F_EPB\Common\booniehat_hs.p3d";
-		picture = "\A3\Characters_F\data\ui\icon_h_booniehat_mcamo_ca.paa";
-		hiddenSelections[] = {"Camo"};
-		hiddenSelectionsTextures[] = {"\sox_extras\headgear\tx\amp_boonie_co.paa"};
-	};
-    
-    class 207_amcu_boonie: H_Booniehat_khk_hs
+    //////////////////////////////
+    //////// Boonie Hats /////////
+    //////////////////////////////
+
+	class 207_amcu_boonie: H_Booniehat_khk_hs
 	{
 		author = "Socks";
 		scope = 2;
@@ -21,7 +14,126 @@
 		picture = "\A3\Characters_F\data\ui\icon_h_booniehat_mcamo_ca.paa";
 		hiddenSelections[] = {"Camo"};
 		hiddenSelectionsTextures[] = {"\sox_extras\headgear\tx\amc_boonie_co.paa"};
+        class XtdGearInfo
+        {
+            model = "207_boonie";
+            camo = "AMCU";
+        };
 	};
+    class 207_ampu_boonie: 207_amcu_boonie
+	{
+		displayName = "Booniehat w/ Comms (AMP)";
+		hiddenSelections[] = {"Camo"};
+		hiddenSelectionsTextures[] = {"\sox_extras\headgear\tx\amp_boonie_co.paa"};
+        class XtdGearInfo
+        {
+            model = "207_boonie";
+            camo = "AMPU";
+        };
+	};
+    class 207_amcs_boonie: 207_amcu_boonie
+    {
+        displayName = "Booniehat w/ Comms (AMS)";
+		hiddenSelections[] = {"Camo"};
+		hiddenSelectionsTextures[] = {"\sox_extras\headgear\tx\ams_boonie_co.paa"};
+        class XtdGearInfo
+        {
+            model = "207_boonie";
+            camo = "AMCS";
+        };
+    };
+    class 207_amct_boonie: 207_amcu_boonie
+    {
+        displayName = "Booniehat w/ Comms (AMT)";
+		hiddenSelections[] = {"Camo"};
+		hiddenSelectionsTextures[] = {"\sox_extras\headgear\tx\amt_boonie_co.paa"};
+        class XtdGearInfo
+        {
+            model = "207_boonie";
+            camo = "AMCT";
+        };
+    };
+    class 207_mmpu_boonie: 207_amcu_boonie
+    {
+        displayName = "Booniehat w/ Comms (MMP)";
+		hiddenSelections[] = {"Camo"};
+		hiddenSelectionsTextures[] = {"\sox_extras\headgear\tx\mmp_boonie_co.paa"};
+        class XtdGearInfo
+        {
+            model = "207_boonie";
+            camo = "MMPU";
+        };
+    };
+    class 207_gpu_boonie: 207_amcu_boonie
+    {
+        displayName = "Booniehat w/ Comms (GPU)";
+		hiddenSelections[] = {"Camo"};
+		hiddenSelectionsTextures[] = {"\sox_extras\headgear\tx\gpu_boonie_co.paa"};
+        class XtdGearInfo
+        {
+            model = "207_boonie";
+            camo = "GPU";
+        };
+    };
+    class 207_dpcu_boonie: 207_amcu_boonie
+    {
+        displayName = "Booniehat w/ Comms (DPC)";
+		hiddenSelections[] = {"Camo"};
+		hiddenSelectionsTextures[] = {"\sox_extras\headgear\tx\dpc_boonie_co.paa"};
+        class XtdGearInfo
+        {
+            model = "207_boonie";
+            camo = "DPCU";
+        };
+    };
+    class 207_dpdu_boonie: 207_amcu_boonie
+    {
+        displayName = "Booniehat w/ Comms (DPD)";
+		hiddenSelections[] = {"Camo"};
+		hiddenSelectionsTextures[] = {"\sox_extras\headgear\tx\dpd_boonie_co.paa"};
+        class XtdGearInfo
+        {
+            model = "207_boonie";
+            camo = "DPDU";
+        };
+    };
+    class 207_dptu_boonie: 207_amcu_boonie
+    {
+        displayName = "Booniehat w/ Comms (DPT)";
+		hiddenSelections[] = {"Camo"};
+		hiddenSelectionsTextures[] = {"\sox_extras\headgear\tx\dpt_boonie_co.paa"};
+        class XtdGearInfo
+        {
+            model = "207_boonie";
+            camo = "DPTU";
+        };
+    };
+    class 207_dpsu_boonie: 207_amcu_boonie
+    {
+        displayName = "Booniehat w/ Comms (DPS)";
+		hiddenSelections[] = {"Camo"};
+		hiddenSelectionsTextures[] = {"\sox_extras\headgear\tx\dps_boonie_co.paa"};
+        class XtdGearInfo
+        {
+            model = "207_boonie";
+            camo = "DPSU";
+        };
+    };
+    class 207_dpnu_boonie: 207_amcu_boonie
+    {
+        displayName = "Booniehat w/ Comms (DPN)";
+		hiddenSelections[] = {"Camo"};
+		hiddenSelectionsTextures[] = {"\sox_extras\headgear\tx\dpn_boonie_co.paa"};
+        class XtdGearInfo
+        {
+            model = "207_boonie";
+            camo = "DPNU";
+        };
+    };
+
+    //////////////////////////////
+    //////// CVC Helmets /////////
+    //////////////////////////////
 
     class 207_CVC_Tan_F1: ADFRC_Gentex_CVC_Tan_M9
     {
