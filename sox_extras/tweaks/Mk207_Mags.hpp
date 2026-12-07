@@ -21,6 +21,8 @@
 	class 9Rnd_45ACP_Mag;
 	class 30Rnd_45ACP_Mag_SMG_01;
 	class 11Rnd_45ACP_Mag;
+	class rhsusf_mag_40Rnd_46x30_AP;
+	class 50Rnd_570x28_SMG_03;
 
 	class Mk207_SPR_Mag: 30Rnd_556x45_Stanag
 	{
@@ -311,17 +313,17 @@
 		tracersEvery = 1;
 	};
 
-	class Mk207_9x19_15Rnd: 16Rnd_9x21_Mag
+	class Mk207_9x19_17Rnd: 16Rnd_9x21_Mag
 	{
 		author = "Socks";
 		ammo = "Mk207_9x19";
-		displayName = "9mm 15Rnd Mag Mk207";
+		displayName = "9mm 17Rnd Mag Mk207";
 		displayNameShort = "9mm Mk207";
 		descriptionShort = "9mm Special Purpose Round";
 		initSpeed = 510;
 		tracersEvery = 0;
 		mass = 6;
-		count = 15;
+		count = 17;
 	};
 	class Mk207_9x19_30Rnd: 30Rnd_9x21_Mag
 	{
@@ -353,17 +355,17 @@
 		mass = 6;
 		count = 7;
 	};
-	class Mk207_45_13Rnd: 11Rnd_45ACP_Mag
+	class Mk207_45_15Rnd: 11Rnd_45ACP_Mag
 	{
 		author = "Socks";
 		ammo = "Mk207_45";
-		displayName = ".45 13Rnd Mag Mk207";
+		displayName = ".45 15Rnd Mag Mk207";
 		displayNameShort = ".45 Mk207";
 		descriptionShort = ".45 Special Purpose Round";
 		initSpeed = 425;
 		tracersEvery = 0;
 		mass = 6;
-		count = 13;
+		count = 15;
 	};
 	class Mk207_45_25Rnd: 30Rnd_45ACP_Mag_SMG_01
 	{
@@ -382,4 +384,26 @@
 		displayName = ".45 25Rnd Mag Mk207 (Tracers)";
 		displayNameShort = ".45 Mk207 Red";
 		tracersEvery = 1;
+	};
+
+	class Mk207_46_40Rnd: rhsusf_mag_40Rnd_46x30_AP
+	{
+		author = "Socks";
+		ammo = "Mk207_46";
+		displayName = "40rnd MP7 SX Mk.207";
+		displayNameShort = "4.6mm Mk207";
+		descriptionShort = "4.6mm Special Purpose Round";
+		initSpeed = 750;
+		tracersEvery = 0;
+	};
+	class Mk207_57_50Rnd: 50Rnd_570x28_SMG_03
+	{
+		author = "Socks";
+		ammo = "Mk207_57";
+		displayName = "5.7mm 50Rnd Mag Mk.207";
+		displayNameShort = "5.7mm Mk207";
+		descriptionShort = "5.7mm Special Purpose Round";
+		initSpeed = 800;
+		tracersEvery = 0;
+		lastRoundsTracer = 0;
 	};

@@ -6,6 +6,8 @@
     class rhsusf_ammo_127x99_mk211;
     class B_9x21_Ball;
     class B_45ACP_Ball;
+    class rhs_ammo_46x30_AP;
+    class B_570x28_Ball;
 
 	class Mk207_SPR: B_556x45_Ball
 	{
@@ -133,7 +135,7 @@
     };
     class Mk207_9x19: B_9x21_Ball
     {
-        hit = 6;
+        hit = 6.5;
         caliber = 1.2;
         nvgOnly = 0;
         model="\A3\Weapons_f\Data\bullettracer\tracer_Red";
@@ -150,7 +152,7 @@
     };
     class Mk207_45: B_45ACP_Ball
     {
-        hit = 6.25;
+        hit = 6;
         caliber = 0.9;
         nvgOnly = 0;
         model="\A3\Weapons_f\Data\bullettracer\tracer_Red";
@@ -164,4 +166,40 @@
         ACE_dragModel=1;
         ACE_muzzleVelocities[]={425, 445, 480};
         ACE_barrelLengths[]={101.6, 127.0, 228.6};
+    };
+    class Mk207_46: rhs_ammo_46x30_AP
+    {
+        hit = 11.5
+        caliber = 1
+        nvgOnly = 0;
+        model="\A3\Weapons_f\Data\bullettracer\tracer_Red";
+        ACE_caliber = 4.65;
+        ACE_bulletLength = 20.3;
+        ACE_bulletMass = 2.0;
+        ACE_ammoTempMuzzleVelocityShifts[] = {-2.655, -2.547, -2.285, -2.012, -1.698, -1.280, -0.764, -0.153, 0.596, 1.517, 2.619};
+        ACE_ballisticCoefficients[] = {0.141};
+        ACE_velocityBoundaries[] = {};
+        ACE_standardAtmosphere = "ICAO";
+        ACE_dragModel = 1;
+        ACE_muzzleVelocities[] = {715}; 
+        ACE_barrelLengths[] = {180};
+        airFriction = -0.003045;
+    };
+    class Mk207_57: B_570x28_Ball
+    {
+        hit = 9.5
+        caliber = 0.7
+        nvgOnly = 0;
+        model="\A3\Weapons_f\Data\bullettracer\tracer_Red";
+        ACE_caliber = 5.7;
+        ACE_bulletLength = 21.6;
+        ACE_bulletMass = 2;
+        ACE_ammoTempMuzzleVelocityShifts[] = {-2.655, -2.547, -2.285, -2.012, -1.698, -1.280, -0.764, -0.153, 0.596, 1.517, 2.619};
+        ACE_ballisticCoefficients[] = {0.084};
+        ACE_velocityBoundaries[] = {};
+        ACE_standardAtmosphere = "ICAO";
+        ACE_dragModel = 7;
+        ACE_muzzleVelocities[] = {800, 875};
+        ACE_barrelLengths[] = {264, 407};
+        airFriction = -0.002619;
     };
