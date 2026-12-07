@@ -6,12 +6,12 @@
 			author = "Socks | ADF Re-Cut";
 			options[] =
 			{
-			//	"camo",
+				"camo",
 				"earpro",
 				"scrim",
 				"patch"
 			};
-		/*	class camo
+			class camo
 			{
 				label = "Camo Pattern"
 				alwaysSelectable = 1;
@@ -19,19 +19,30 @@
 				{
 					"AMC",
 					"AMP",
-					"BLK"
+					"AMS",
+					"AMT",
+					"BLK",
+					"MMP"
 				};
 				class AMC
 				{
-					label = "AMC";
 					image = "\sox_extras\ui\amc_co.paa";
 					description = "Australian Multicam";
 				};
 				class AMP
 				{
-					label = "AMP";
 					image = "\sox_extras\ui\amp_co.paa";
 					description = "Australian Multi Pattern";
+				};
+				class AMS
+				{
+					image = "\sox_extras\ui\ams_co.paa";
+					description = "Australian Multicam, Snow";
+				};
+				class AMT
+				{
+					image = "\sox_extras\ui\amt_co.paa";
+					description = "Australian Multicam, Tropic";
 				};
 				class BLK
 				{
@@ -39,7 +50,12 @@
 					image = "#(rgb,1,1,1)color(0.062745,0.062745,0.062745,1)";
 					description = "Black AMC";
 				};
-			};*/
+				class MMP
+				{
+					image = "\sox_extras\ui\mmpu_co.paa";
+					description = "Maritime Multi Pattern";
+				};
+			};
 			class earpro
 			{
 				label = "Earpro";
