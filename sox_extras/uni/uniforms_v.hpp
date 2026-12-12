@@ -1,4 +1,5 @@
 	class B_Soldier_base_F;
+	class B_Soldier_diver_base_F;
 
 	class 207_amcu: B_Soldier_base_F
 	{
@@ -44,4 +45,144 @@
 		hiddenUnderwaterSelections[] = {"hide"};
 		shownUnderwaterSelections[] = {"unhide","unhide2"};
 		hiddenUnderwaterSelectionsTextures[] = {"\A3\characters_f\Common\Data\diver_equip_nato_co.paa","\A3\characters_f\Common\Data\diver_equip_nato_co.paa","\A3\characters_f\data\visors_ca.paa"};
+	};
+	class 207_wetsuit_amc: B_Soldier_diver_base_F
+	{
+		author = "Socks";
+		scope = 1;
+		displayName = "Wetsuit (AMCU)";
+		vehicleClass = "MenDiver";
+		uniformClass = "207_wetsuit_amc_U";
+		model="\A3\characters_F\Common\diver_slotable.p3d";
+		hiddenSelections[] =
+		{
+			"Camo1",
+			"Camo2",
+			"insignia"
+		};
+		hiddenSelectionsTextures[] =
+		{
+			"\sox_extras\uni\tx\amc_diver_suit_co.paa",
+			"\sox_extras\vests\tx\amc_diver_equip_co.paa"
+		};
+		hiddenUnderwaterSelections[] =
+		{
+			"hide"
+		};
+		shownUnderwaterSelections[] =
+		{
+			"unhide",
+			"unhide2"
+		};
+		hiddenUnderwaterSelectionsTextures[] =
+		{
+			"\sox_extras\vests\tx\amc_diver_equip_co.paa",
+			"\sox_extras\vests\tx\amc_diver_equip_co.paa",
+			"\A3\characters_f\data\visors_ca.paa"
+		};
+	};
+	class 207_wetsuit_amp: B_Soldier_diver_base_F
+	{
+		author = "Socks";
+		scope = 1;
+		displayName = "Wetsuit (AMPU)";
+		vehicleClass = "MenDiver";
+		uniformClass = "207_wetsuit_amp_U";
+		model="\A3\characters_F\Common\diver_slotable.p3d";
+		hiddenSelections[] =
+		{
+			"Camo1",
+			"Camo2",
+			"insignia"
+		};
+		hiddenSelectionsTextures[] =
+		{
+			"\sox_extras\uni\tx\amp_diver_suit_co.paa",
+			"\sox_extras\vests\tx\amp_diver_equip_co.paa"
+		};
+		hiddenUnderwaterSelections[] =
+		{
+			"hide"
+		};
+		shownUnderwaterSelections[] =
+		{
+			"unhide",
+			"unhide2"
+		};
+		hiddenUnderwaterSelectionsTextures[] =
+		{
+			"\sox_extras\vests\tx\amp_diver_equip_co.paa",
+			"\sox_extras\vests\tx\amp_diver_equip_co.paa",
+			"\A3\characters_f\data\visors_ca.paa"
+		};
+	};
+	class 207_wetsuit_ams: B_Soldier_diver_base_F
+	{
+		author = "Socks";
+		scope = 1;
+		displayName = "Wetsuit (AMCS)";
+		vehicleClass = "MenDiver";
+		uniformClass = "207_wetsuit_ams_U";
+		model="\A3\characters_F\Common\diver_slotable.p3d";
+		hiddenSelections[] =
+		{
+			"Camo1",
+			"Camo2",
+			"insignia"
+		};
+		hiddenSelectionsTextures[] =
+		{
+			"\sox_extras\uni\tx\ams_diver_suit_co.paa",
+			"\sox_extras\vests\tx\ams_diver_equip_co.paa"
+		};
+		hiddenUnderwaterSelections[] =
+		{
+			"hide"
+		};
+		shownUnderwaterSelections[] =
+		{
+			"unhide",
+			"unhide2"
+		};
+		hiddenUnderwaterSelectionsTextures[] =
+		{
+			"\sox_extras\vests\tx\ams_diver_equip_co.paa",
+			"\sox_extras\vests\tx\ams_diver_equip_co.paa",
+			"\A3\characters_f\data\visors_ca.paa"
+		};
+	};
+	class 207_wetsuit_amt: B_Soldier_diver_base_F
+	{
+		author = "Socks";
+		scope = 1;
+		displayName = "Wetsuit (AMCT)";
+		vehicleClass = "MenDiver";
+		uniformClass = "207_wetsuit_amt_U";
+		model="\A3\characters_F\Common\diver_slotable.p3d";
+		hiddenSelections[] =
+		{
+			"Camo1",
+			"Camo2",
+			"insignia"
+		};
+		hiddenSelectionsTextures[] =
+		{
+			"\sox_extras\uni\tx\amt_diver_suit_co.paa",
+			"\sox_extras\vests\tx\amt_diver_equip_co.paa"
+		};
+		hiddenUnderwaterSelections[] =
+		{
+			"hide"
+		};
+		shownUnderwaterSelections[] =
+		{
+			"unhide",
+			"unhide2"
+		};
+		hiddenUnderwaterSelectionsTextures[] =
+		{
+			"\sox_extras\vests\tx\amt_diver_equip_co.paa",
+			"\sox_extras\vests\tx\amt_diver_equip_co.paa",
+			"\A3\characters_f\data\visors_ca.paa"
+		};
 	};
