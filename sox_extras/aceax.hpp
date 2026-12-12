@@ -7,7 +7,6 @@
 			options[] =
 			{
 				"camo",
-				"earpro",
 				"scrim",
 				"patch"
 			};
@@ -54,25 +53,6 @@
 				{
 					image = "\sox_extras\ui\mmpu_co.paa";
 					description = "Maritime Multi Pattern";
-				};
-			};
-			class earpro
-			{
-				label = "Earpro";
-				values[] =
-				{
-					"comtac",
-					"amps"
-				};
-				class comtac
-				{
-					label = "Comtac-6";
-					description = "Comtac-6";
-				};
-				class amps
-				{
-					label = "Amps";
-					description = "Amps";
 				};
 			};
 			class scrim
@@ -393,6 +373,80 @@
 						"\A3\Characters_F\Common\Data\basicbody_black_co.paa"
 					};
 					image = "\sox_extras\ui\dpnu_co.paa";
+				};
+			};
+		};
+
+		class 207_wetsuit
+		{
+			label = "Wetsuit";
+			author = "Socks";
+			options[] =
+			{
+				"camo"
+			};
+			class camo
+			{
+				label = "Camo";
+				values[] =
+				{
+					"AMCU",
+					"AMPU",
+					"AMCS",
+					"AMCT"
+				};
+				class AMCU
+				{
+					image = "\sox_extras\ui\amc_co.paa";
+				};
+				class AMPU
+				{
+					image = "\sox_extras\ui\amp_co.paa";
+				};
+				class AMCS
+				{
+					image = "\sox_extras\ui\ams_co.paa";
+				};
+				class AMCT
+				{
+					image = "\sox_extras\ui\amt_co.paa";
+				};
+			};
+		};
+
+		class 207_rebreather
+		{
+			label = "Rebreather";
+			author = "Socks";
+			options[] =
+			{
+				"camo"
+			};
+			class camo
+			{
+				label = "Camo";
+				values[] =
+				{
+					"AMCU",
+					"AMPU",
+					"AMCS",
+					"AMCT"
+				};
+				class AMCU
+				{
+					image = "\sox_extras\ui\amc_co.paa";
+				};
+				class AMPU
+				{
+					image = "\sox_extras\ui\amp_co.paa";
+				};
+				class AMCS
+				{
+					image = "\sox_extras\ui\ams_co.paa";
+				};
+				class AMCT
+				{
+					image = "\sox_extras\ui\amt_co.paa";
 				};
 			};
 		};
