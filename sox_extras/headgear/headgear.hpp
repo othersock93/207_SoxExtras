@@ -166,7 +166,7 @@
 
     class 207_CVC_Tan_F2: ADFRC_Gentex_CVC_Tan_M9
     {
-        scope = 0;
+        scope = 2;
         author = "Socks | ADF Re-Cut";
         displayName = "Gentex CVC (Foxtrot 2, Tan)";
         hiddenSelections[] = {"camo"};
@@ -180,7 +180,7 @@
     };
     class 207_CVC_OD_F2: ADFRC_Gentex_CVC_Tan_M9
     {
-        scope = 0;
+        scope = 2;
         author = "Socks | ADF Re-Cut";
         displayName = "Gentex CVC (Foxtrot 2, Olive)";
         hiddenSelections[] = {"camo"};
@@ -212,7 +212,7 @@
     {
         scope = 2;
         author = "Socks | ADF Re-Cut";
-        displayName = "Gentex CVC (Dasiy 1, Olive)";
+        displayName = "Gentex CVC (Daisy 1, Olive)";
         hiddenSelections[] = {"camo"};
         hiddenSelectionsTextures[] = {"\sox_extras\headgear\tx\dsy1_cvc_od_co.paa"};
         class XtdGearInfo
@@ -242,7 +242,7 @@
     {
         scope = 2;
         author = "Socks | ADF Re-Cut";
-        displayName = "Gentex CVC (Dasiy 2, Olive)";
+        displayName = "Gentex CVC (Daisy 2, Olive)";
         hiddenSelections[] = {"camo"};
         hiddenSelectionsTextures[] = {"\sox_extras\headgear\tx\dsy2_cvc_od_co.paa"};
         class XtdGearInfo
@@ -250,5 +250,65 @@
             model = "cvc_helm";
             colour = "OD";
             patch = "Dsy_2";
+        };
+    };
+
+    class 207_CVC_Tan_S1: ADFRC_Gentex_CVC_Tan_M9
+    {
+        scope = 2;
+        author = "Socks | ADF Re-Cut";
+        displayName = "Gentex CVC (Shelldrake 1, Tan)";
+        hiddenSelections[] = {"camo"};
+        hiddenSelectionsTextures[] = {"\sox_extras\headgear\tx\sdk1_cvc_tan_co.paa"};
+        class XtdGearInfo
+        {
+            model = "cvc_helm";
+            colour = "Tan";
+            patch = "Sdk_1";
+        };
+    };
+
+    class 207_CVC_OD_S1: ADFRC_Gentex_CVC_Tan_M9
+    {
+        scope = 2;
+        author = "Socks | ADF Re-Cut";
+        displayName = "Gentex CVC (Shelldrake 1, Olive)";
+        hiddenSelections[] = {"camo"};
+        hiddenSelectionsTextures[] = {"\sox_extras\headgear\tx\sdk1_cvc_od_co.paa"};
+        class XtdGearInfo
+        {
+            model = "cvc_helm";
+            colour = "OD";
+            patch = "Sdk_1";
+        };
+    };
+
+    class 207_CVC_Tan_S2: ADFRC_Gentex_CVC_Tan_M9
+    {
+        scope = 2;
+        author = "Socks | ADF Re-Cut";
+        displayName = "Gentex CVC (Shelldrake 2, Tan)";
+        hiddenSelections[] = {"camo"};
+        hiddenSelectionsTextures[] = {"\sox_extras\headgear\tx\sdk2_cvc_tan_co.paa"};
+        class XtdGearInfo
+        {
+            model = "cvc_helm";
+            colour = "Tan";
+            patch = "Sdk_2";
+        };
+    };
+
+    class 207_CVC_OD_S2: ADFRC_Gentex_CVC_Tan_M9
+    {
+        scope = 2;
+        author = "Socks | ADF Re-Cut";
+        displayName = "Gentex CVC (Shelldrake 2, Olive)";
+        hiddenSelections[] = {"camo"};
+        hiddenSelectionsTextures[] = {"\sox_extras\headgear\tx\sdk2_cvc_od_co.paa"};
+        class XtdGearInfo
+        {
+            model = "cvc_helm";
+            colour = "OD";
+            patch = "Sdk_2";
         };
     };

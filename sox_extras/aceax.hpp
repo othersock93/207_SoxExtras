@@ -490,12 +490,14 @@
 					"Fox_1",
 					"Fox_2",
 					"Dsy_1",
-					"Dsy_2"
+					"Dsy_2",
+					"Sdk_1",
+					"Sdk_2"
 				};
 				class Fox_1
 				{
 					label = "Foxtrot 1";
-					description = "Foxtrot Art";
+					description = "No Art";
 				};
 				class Fox_2
 				{
@@ -505,12 +507,22 @@
 				class Dsy_1
 				{
 					label = "Daisy 1";
-					description = "Daisy Art";
+					description = "No Art";
 				};
 				class Dsy_2
 				{
 					label = "Daisy 2";
 					description = "Daisy Art";
+				};
+				class Sdk_1
+				{
+					label = "Shelldrake 1";
+					description = "No Art";
+				};
+				class Sdk_2
+				{
+					label = "Shelldrake 2";
+					description = "Shelldrake Art";
 				};
 			};
 		};
