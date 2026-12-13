@@ -120,16 +120,22 @@ class CfgPatches
 			"207_mmpu_boonie",
 			"207_CVC_Tan_D1",
 			"207_CVC_Tan_D2",
+			"207_CVC_Tan_D3",
 			"207_CVC_Tan_F1",
 			"207_CVC_Tan_F2",
+			"207_CVC_Tan_F3",
 			"207_CVC_Tan_S1",
 			"207_CVC_Tan_S2",
+			"207_CVC_Tan_S3",
 			"207_CVC_OD_D1",
 			"207_CVC_OD_D2",
+			"207_CVC_OD_D3",
 			"207_CVC_OD_F1",
 			"207_CVC_OD_F2",
+			"207_CVC_OD_F3",
 			"207_CVC_OD_S1",
 			"207_CVC_OD_S2",
+			"207_CVC_OD_S3",
 			"adfrc_patrol_bullock_ampu_177"
 		};
 		weapons[]=

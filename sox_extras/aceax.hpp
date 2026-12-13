@@ -489,20 +489,28 @@
 				{
 					"Fox_1",
 					"Fox_2",
+					"Fox_3",
 					"Dsy_1",
 					"Dsy_2",
+					"Dsy_3",
 					"Sdk_1",
-					"Sdk_2"
+					"Sdk_2",
+					"Sdk_3"
 				};
 				class Fox_1
 				{
-					label = "Foxtrot 1";
+					label = "Foxtrot";
 					description = "No Art";
 				};
 				class Fox_2
 				{
 					label = "Foxtrot 2";
-					description = "Foxtrot Art";
+					description = "OPDEM Tally";
+				};
+				class Fox_3
+				{
+					label = "Foxtrot 3";
+					description = "FOXTORT";
 				};
 				class Dsy_1
 				{
@@ -512,7 +520,12 @@
 				class Dsy_2
 				{
 					label = "Daisy 2";
-					description = "Daisy Art";
+					description = "Kill Tracker";
+				};
+				class Dsy_3
+				{
+					label = "Daisy 3";
+					description = "Woman's Job";
 				};
 				class Sdk_1
 				{
@@ -522,7 +535,12 @@
 				class Sdk_2
 				{
 					label = "Shelldrake 2";
-					description = "Shelldrake Art";
+					description = "Warheads on Foreheads";
+				};
+				class Sdk_3
+				{
+					label = "Shelldrake 3";
+					description = "My Child is a UGV";
 				};
 			};
 		};
