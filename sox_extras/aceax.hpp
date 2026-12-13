@@ -525,7 +525,7 @@
 				class Dsy_3
 				{
 					label = "Daisy 3";
-					description = "Woman's Job";
+					description = "Woman's Game";
 				};
 				class Sdk_1
 				{
